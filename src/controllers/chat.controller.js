@@ -1,5 +1,5 @@
 const { HumanMessage, AIMessage } = require("@langchain/core/messages");
-const model = require("../config/groq");
+const model = require("../config/google");
 const chatModel = require("../models/chat.model");
 const userModel = require("../models/user.model");
 
