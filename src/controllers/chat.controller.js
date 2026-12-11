@@ -7,13 +7,13 @@ async function message(req, res) {
   try {
     const { message, chatId } = req.body;
     let userId = req.user._id;
-    const title = message.trim().slice(0, 50);
     if (typeof message !== "string" || !message.trim()) {
       return res.status(400).json({
         success: false,
         message: "Message is required",
       });
     }
+    const title = message.trim().slice(0, 50);
 
     let chat;
 
